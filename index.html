@@ -24,12 +24,12 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RMTFL56H4D');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500&family=Figtree:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Figtree:wght@400;500;600&display=swap">
 <link rel="preload" as="image" href="images/riccardo-chef.webp" fetchpriority="high">
 <style>
 /* ==========================================================
    DA RICCO Studio, v4 (Dec 2026)
-   Italian editorial: Bodoni (cut in Parma) + Figtree,
+   Italian editorial: Lora (readable serif) + Figtree,
    forest green structure, ivory paper, terracotta and gold accents,
    arches and thin rules instead of rounded cards.
    ========================================================== */
@@ -37,7 +37,7 @@
   --green:#183D32; --green-2:#1F4C3F; --ivory:#F7F3EA; --paper:#FBF8F2;
   --terra:#B75E43; --terra-ink:#9A4A32; --olive:#858B63; --espresso:#30251F; --gold:#C5A46D;
   --ink:#30251F; --ink-2:#5B4E45; --rule:#DED5C4; --rule-g:rgba(197,164,109,.45);
-  --serif:"Bodoni Moda",Didot,"Bodoni 72",Georgia,serif; --sans:"Figtree",system-ui,sans-serif;
+  --serif:"Lora",Georgia,serif; --sans:"Figtree",system-ui,sans-serif;
   --wrap:1220px; --ease:cubic-bezier(.2,.7,.2,1);
 }
 *{box-sizing:border-box}
@@ -84,7 +84,7 @@ header.scrolled{border-color:var(--rule)}
 .hero{padding:clamp(40px,6vw,80px) 0 clamp(90px,10vw,130px);overflow:hidden}
 .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(40px,6vw,90px);align-items:center}
 .hero .accent{margin-bottom:26px}
-.hero h1{font-size:clamp(44px,5.4vw,80px);line-height:1.02;color:var(--green)}
+.hero h1{font-size:clamp(40px,4.5vw,66px);line-height:1.02;color:var(--green)}
 .hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
 .hero h1 .ln span{display:block}
 .hero h1 em{font-style:italic;font-weight:400;color:var(--terra)}
@@ -96,7 +96,7 @@ header.scrolled{border-color:var(--rule)}
 .arch img{width:100%;height:100%;object-fit:cover;object-position:46% 22%}
 .plate-disc{position:absolute;left:-15%;bottom:7%;width:42%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:7px solid var(--ivory);box-shadow:0 24px 40px -24px rgba(48,37,31,.55)}
 .plate-disc img{width:100%;height:100%;object-fit:cover;transform:scale(1.12)}
-.years{position:absolute;right:-6%;top:12%;background:var(--ivory);border:1px solid var(--gold);padding:14px 18px 12px;text-align:center;line-height:1.2;font-size:14.5px;color:var(--ink-2)}
+.years{position:absolute;right:-6%;bottom:6%;background:var(--ivory);border:1px solid var(--gold);padding:14px 18px 12px;text-align:center;line-height:1.2;font-size:14.5px;color:var(--ink-2)}
 .years b{display:block;font-family:var(--serif);font-weight:500;font-size:42px;line-height:1;color:var(--green)}
 /* one orchestrated entrance */
 .js .hero h1 .ln span{transform:translateY(105%)}
@@ -151,7 +151,7 @@ dialog img{width:100%;max-height:78vh;object-fit:contain;background:var(--green)
 /* ---------- About ---------- */
 .about{background:var(--paper);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
 .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(40px,7vw,110px);align-items:start}
-.big-num{font-family:var(--serif);font-weight:400;font-size:clamp(130px,17vw,240px);line-height:.85;color:var(--green);letter-spacing:-.03em}
+.big-num{font-family:var(--serif);font-weight:500;font-size:clamp(130px,17vw,240px);line-height:.85;color:var(--green);letter-spacing:-.03em}
 .big-num sup{font-size:.4em;color:var(--terra);vertical-align:top;margin-left:.04em}
 .big-cap{margin:14px 0 0;font-size:18px;color:var(--ink-2);max-width:15em}
 .focus{list-style:none;margin:48px 0 0;padding:0;border-top:1px solid var(--rule)}
